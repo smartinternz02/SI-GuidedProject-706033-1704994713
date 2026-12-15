@@ -1,0 +1,11 @@
+# Katalon Studio generated artifacts
+bin/
+Libs/
+/Reports/
+output/
+.classpath
+.project
+.settings/
+*.log
+*.class
+temp/

@@ -1,0 +1,622 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="TS_CURA_Regression" time="68.709" tests="4" passed="4" failures="0" errors="0" incompleted="0" skipped="0">
+   <testsuite name="TS_CURA_Regression" tests="4" passed="4" failures="0" errors="0" incompleted="0" skipped="0" time="68.709" timestamp="2026-12-15T15:35:56.592Z" hostname="18112 - Satyendra7312" id="Test Suites/TS_CURA_Regression" status="PASSED">
+      <properties>
+         <property name="deviceName" value=""/>
+         <property name="devicePlatform"/>
+         <property name="logFolder" value="C:\\Users\\18112\\Downloads\\SmartInternz-Projects\\SI-GuidedProject-706033-1704994713\\Reports\\20261215_210550\\TS_CURA_Regression\\20261215_210550"/>
+         <property name="logFiles" value="C:\\Users\\18112\\Downloads\\SmartInternz-Projects\\SI-GuidedProject-706033-1704994713\\Reports\\20261215_210550\\TS_CURA_Regression\\20261215_210550\\console0.log, C:\\Users\\18112\\Downloads\\SmartInternz-Projects\\SI-GuidedProject-706033-1704994713\\Reports\\20261215_210550\\TS_CURA_Regression\\20261215_210550\\execution0.log"/>
+         <property name="attachments" value=""/>
+         <property name="executionBindingVariables" value="[]"/>
+         <property name="hostName" value="18112 - Satyendra7312"/>
+         <property name="os" value="Windows 11 64bit"/>
+         <property name="katalonVersion" value="11.8.0"/>
+         <property name="browser" value="Chrome 158.0.8127.109"/>
+         <property name="userFullName" value="Satyendra Vishwakarma"/>
+         <property name="hostAddress" value="192.168.0.103"/>
+         <property name="sessionId" value="0b057767008dbde957709cc26b406425"/>
+         <property name="projectName" value="SI-GuidedProject-706033"/>
+         <property name="seleniumVersion" value="4.46.0"/>
+         <property name="proxyInformation" value="ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList=&quot;&quot;, isApplyToDesiredCapabilities=true }"/>
+         <property name="platform" value="Windows 11"/>
+      </properties>
+      <testcase name="Test Cases/TC01_Login_Valid" time="13.118" classname="Test Cases/TC01_Login_Valid" status="PASSED" tag="smoke,login">
+         <system-out><![CDATA[15-12-2026T21:05:57 - [TEST_CASE][PASSED] - Test Cases/TC01_Login_Valid: Test Cases/TC01_Login_Valid
+
+15-12-2026T21:05:57 - [TEST_STEP][PASSED] - Start listener action : beforeTestCase: --- Starting Test Case: Test Cases/TC01_Login_Valid ---
+
+15-12-2026T21:05:57 - [TEST_STEP][PASSED] - logInfo("--- Starting Test Case: " + testCaseContext.getTestCaseId() + " ---"): --- Starting Test Case: Test Cases/TC01_Login_Valid ---
+
+15-12-2026T21:05:57 - [MESSAGE][INFO] - --- Starting Test Case: Test Cases/TC01_Login_Valid ---
+
+15-12-2026T21:05:57 - [TEST_STEP][PASSED] - cura.ButtonValidator.openCuraApp(baseUrl): cura.ButtonValidator.openCuraApp is PASSED
+
+15-12-2026T21:05:57 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+15-12-2026T21:05:57 - [MESSAGE][INFO] - User set preference: ['args', '[--incognito, --disable-save-password-bubble, --disable-features=PasswordLeakDetection]']
+
+15-12-2026T21:05:57 - [MESSAGE][INFO] - User set preference: ['prefs', '{credentials_enable_service=false, profile.password_manager_enabled=false, profile.password_manager_leak_detection=false}']
+
+15-12-2026T21:05:57 - [MESSAGE][WARNING] - The "Wait for network requests to finish" option is deprecated and can slow down execution. Smart Wait already waits for the target element to be ready.
+
+15-12-2026T21:05:57 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+15-12-2026T21:06:00 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+15-12-2026T21:06:00 - [MESSAGE][PASSED] - Current window maximized
+
+15-12-2026T21:06:02 - [MESSAGE][PASSED] - Navigate to 'https://katalon-demo-cura.herokuapp.com/' successfully
+
+15-12-2026T21:06:02 - [MESSAGE][PASSED] - cura.ButtonValidator.openCuraApp is PASSED
+
+15-12-2026T21:06:02 - [TEST_STEP][PASSED] - cura.ButtonValidator.verifyAndClickButton(findTestObject("Object Repository/CURA/btn_MakeAppointment"), "Make Appointment", timeout): cura.ButtonValidator.verifyAndClickButton is PASSED
+
+15-12-2026T21:06:03 - [MESSAGE][PASSED] - Object 'Object Repository/CURA/btn_MakeAppointment' is visible
+
+15-12-2026T21:06:03 - [MESSAGE][PASSED] - Scroll to object 'Object Repository/CURA/btn_MakeAppointment' successfully
+
+15-12-2026T21:06:03 - [MESSAGE][PASSED] - Object 'Object Repository/CURA/btn_MakeAppointment' is visible
+
+15-12-2026T21:06:04 - [MESSAGE][PASSED] - Object 'Object Repository/CURA/btn_MakeAppointment' is clickable
+
+15-12-2026T21:06:04 - [MESSAGE][INFO] - Verified clickable button: Make Appointment
+
+15-12-2026T21:06:04 - [MESSAGE][PASSED] - Object: 'Object Repository/CURA/btn_MakeAppointment' is clicked on
+
+15-12-2026T21:06:04 - [MESSAGE][PASSED] - cura.ButtonValidator.verifyAndClickButton is PASSED
+
+15-12-2026T21:06:05 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/CURA/txt_Username"), username): Text 'John Doe' is set on object 'Object Repository/CURA/txt_Username'
+
+15-12-2026T21:06:06 - [MESSAGE][PASSED] - Text 'John Doe' is set on object 'Object Repository/CURA/txt_Username'
+
+15-12-2026T21:06:06 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/CURA/txt_Password"), password): Text 'ThisIsNotAPassword' is set on object 'Object Repository/CURA/txt_Password'
+
+15-12-2026T21:06:06 - [MESSAGE][PASSED] - Text 'ThisIsNotAPassword' is set on object 'Object Repository/CURA/txt_Password'
+
+15-12-2026T21:06:06 - [TEST_STEP][PASSED] - cura.ButtonValidator.verifyAndClickButton(findTestObject("Object Repository/CURA/btn_Login"), "Login", timeout): cura.ButtonValidator.verifyAndClickButton is PASSED
+
+15-12-2026T21:06:07 - [MESSAGE][PASSED] - Object 'Object Repository/CURA/btn_Login' is visible
+
+15-12-2026T21:06:07 - [MESSAGE][PASSED] - Scroll to object 'Object Repository/CURA/btn_Login' successfully
+
+15-12-2026T21:06:07 - [MESSAGE][PASSED] - Object 'Object Repository/CURA/btn_Login' is visible
+
+15-12-2026T21:06:08 - [MESSAGE][PASSED] - Object 'Object Repository/CURA/btn_Login' is clickable
+
+15-12-2026T21:06:08 - [MESSAGE][INFO] - Verified clickable button: Login
+
+15-12-2026T21:06:09 - [MESSAGE][PASSED] - Object: 'Object Repository/CURA/btn_Login' is clicked on
+
+15-12-2026T21:06:09 - [MESSAGE][PASSED] - cura.ButtonValidator.verifyAndClickButton is PASSED
+
+15-12-2026T21:06:09 - [TEST_STEP][PASSED] - waitForElementVisible(findTestObject("Object Repository/CURA/btn_BookAppointment"), timeout): Object 'Object Repository/CURA/btn_BookAppointment' is visible
+
+15-12-2026T21:06:09 - [MESSAGE][PASSED] - Object 'Object Repository/CURA/btn_BookAppointment' is visible
+
+15-12-2026T21:06:09 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("Object Repository/CURA/dd_Facility")): Object 'Object Repository/CURA/dd_Facility' is visible
+
+15-12-2026T21:06:09 - [MESSAGE][PASSED] - Object 'Object Repository/CURA/dd_Facility' is visible
+
+15-12-2026T21:06:09 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+15-12-2026T21:06:10 - [MESSAGE][PASSED] - Browser is closed
+
+15-12-2026T21:06:10 - [TEST_STEP][PASSED] - Start listener action : afterTestCase: --- Finished Test Case: Test Cases/TC01_Login_Valid | Status: PASSED ---
+
+15-12-2026T21:06:10 - [TEST_STEP][PASSED] - status = testCaseContext.getTestCaseStatus(): null
+
+15-12-2026T21:06:10 - [TEST_STEP][PASSED] - tcId = testCaseContext.getTestCaseId(): null
+
+15-12-2026T21:06:10 - [TEST_STEP][PASSED] - if ("PASSED".equalsIgnoreCase(status)): null
+
+15-12-2026T21:06:10 - [TEST_STEP][PASSED] - (passedCount++): null
+
+15-12-2026T21:06:10 - [TEST_STEP][PASSED] - logInfo("--- Finished Test Case: " + tcId + " | Status: " + status + " ---"): --- Finished Test Case: Test Cases/TC01_Login_Valid | Status: PASSED ---
+
+15-12-2026T21:06:10 - [MESSAGE][INFO] - --- Finished Test Case: Test Cases/TC01_Login_Valid | Status: PASSED ---]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/TC02_Login_Invalid" time="10.626" classname="Test Cases/TC02_Login_Invalid" status="PASSED" tag="negative,login">
+         <system-out><![CDATA[15-12-2026T21:06:10 - [TEST_CASE][PASSED] - Test Cases/TC02_Login_Invalid: Test Cases/TC02_Login_Invalid
+
+15-12-2026T21:06:10 - [TEST_STEP][PASSED] - Start listener action : beforeTestCase: --- Starting Test Case: Test Cases/TC02_Login_Invalid ---
+
+15-12-2026T21:06:10 - [TEST_STEP][PASSED] - logInfo("--- Starting Test Case: " + testCaseContext.getTestCaseId() + " ---"): --- Starting Test Case: Test Cases/TC02_Login_Invalid ---
+
+15-12-2026T21:06:10 - [MESSAGE][INFO] - --- Starting Test Case: Test Cases/TC02_Login_Invalid ---
+
+15-12-2026T21:06:10 - [TEST_STEP][PASSED] - cura.ButtonValidator.openCuraApp(baseUrl): cura.ButtonValidator.openCuraApp is PASSED
+
+15-12-2026T21:06:10 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+15-12-2026T21:06:10 - [MESSAGE][INFO] - User set preference: ['args', '[--incognito, --disable-save-password-bubble, --disable-features=PasswordLeakDetection]']
+
+15-12-2026T21:06:10 - [MESSAGE][INFO] - User set preference: ['prefs', '{credentials_enable_service=false, profile.password_manager_enabled=false, profile.password_manager_leak_detection=false}']
+
+15-12-2026T21:06:10 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+15-12-2026T21:06:11 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+15-12-2026T21:06:11 - [MESSAGE][PASSED] - Current window maximized
+
+15-12-2026T21:06:14 - [MESSAGE][PASSED] - Navigate to 'https://katalon-demo-cura.herokuapp.com/' successfully
+
+15-12-2026T21:06:14 - [MESSAGE][PASSED] - cura.ButtonValidator.openCuraApp is PASSED
+
+15-12-2026T21:06:14 - [TEST_STEP][PASSED] - cura.ButtonValidator.verifyAndClickButton(findTestObject("Object Repository/CURA/btn_MakeAppointment"), "Make Appointment", timeout): cura.ButtonValidator.verifyAndClickButton is PASSED
+
+15-12-2026T21:06:14 - [MESSAGE][PASSED] - Object 'Object Repository/CURA/btn_MakeAppointment' is visible
+
+15-12-2026T21:06:14 - [MESSAGE][PASSED] - Scroll to object 'Object Repository/CURA/btn_MakeAppointment' successfully
+
+15-12-2026T21:06:15 - [MESSAGE][PASSED] - Object 'Object Repository/CURA/btn_MakeAppointment' is visible
+
+15-12-2026T21:06:15 - [MESSAGE][PASSED] - Object 'Object Repository/CURA/btn_MakeAppointment' is clickable
+
+15-12-2026T21:06:15 - [MESSAGE][INFO] - Verified clickable button: Make Appointment
+
+15-12-2026T21:06:16 - [MESSAGE][PASSED] - Object: 'Object Repository/CURA/btn_MakeAppointment' is clicked on
+
+15-12-2026T21:06:16 - [MESSAGE][PASSED] - cura.ButtonValidator.verifyAndClickButton is PASSED
+
+15-12-2026T21:06:16 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/CURA/txt_Username"), "InvalidUser"): Text 'InvalidUser' is set on object 'Object Repository/CURA/txt_Username'
+
+15-12-2026T21:06:17 - [MESSAGE][PASSED] - Text 'InvalidUser' is set on object 'Object Repository/CURA/txt_Username'
+
+15-12-2026T21:06:17 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/CURA/txt_Password"), "WrongPassword123"): Text 'WrongPassword123' is set on object 'Object Repository/CURA/txt_Password'
+
+15-12-2026T21:06:17 - [MESSAGE][PASSED] - Text 'WrongPassword123' is set on object 'Object Repository/CURA/txt_Password'
+
+15-12-2026T21:06:17 - [TEST_STEP][PASSED] - cura.ButtonValidator.verifyAndClickButton(findTestObject("Object Repository/CURA/btn_Login"), "Login (Negative)", timeout): cura.ButtonValidator.verifyAndClickButton is PASSED
+
+15-12-2026T21:06:18 - [MESSAGE][PASSED] - Object 'Object Repository/CURA/btn_Login' is visible
+
+15-12-2026T21:06:18 - [MESSAGE][PASSED] - Scroll to object 'Object Repository/CURA/btn_Login' successfully
+
+15-12-2026T21:06:18 - [MESSAGE][PASSED] - Object 'Object Repository/CURA/btn_Login' is visible
+
+15-12-2026T21:06:18 - [MESSAGE][PASSED] - Object 'Object Repository/CURA/btn_Login' is clickable
+
+15-12-2026T21:06:18 - [MESSAGE][INFO] - Verified clickable button: Login (Negative)
+
+15-12-2026T21:06:19 - [MESSAGE][PASSED] - Object: 'Object Repository/CURA/btn_Login' is clicked on
+
+15-12-2026T21:06:19 - [MESSAGE][PASSED] - cura.ButtonValidator.verifyAndClickButton is PASSED
+
+15-12-2026T21:06:19 - [TEST_STEP][PASSED] - waitForElementVisible(findTestObject("Object Repository/CURA/lbl_LoginFailed"), timeout): Object 'Object Repository/CURA/lbl_LoginFailed' is visible
+
+15-12-2026T21:06:20 - [MESSAGE][PASSED] - Object 'Object Repository/CURA/lbl_LoginFailed' is visible
+
+15-12-2026T21:06:20 - [TEST_STEP][PASSED] - verifyElementText(findTestObject("Object Repository/CURA/lbl_LoginFailed"), "Login failed! Please ensure the username and password are valid."): Actual text and expected text of test object 'Object Repository/CURA/lbl_LoginFailed' are matched.
+
+15-12-2026T21:06:20 - [MESSAGE][PASSED] - Actual text and expected text of test object 'Object Repository/CURA/lbl_LoginFailed' are matched.
+
+15-12-2026T21:06:20 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+15-12-2026T21:06:20 - [MESSAGE][PASSED] - Browser is closed
+
+15-12-2026T21:06:20 - [TEST_STEP][PASSED] - Start listener action : afterTestCase: --- Finished Test Case: Test Cases/TC02_Login_Invalid | Status: PASSED ---
+
+15-12-2026T21:06:20 - [TEST_STEP][PASSED] - status = testCaseContext.getTestCaseStatus(): null
+
+15-12-2026T21:06:20 - [TEST_STEP][PASSED] - tcId = testCaseContext.getTestCaseId(): null
+
+15-12-2026T21:06:20 - [TEST_STEP][PASSED] - if ("PASSED".equalsIgnoreCase(status)): null
+
+15-12-2026T21:06:20 - [TEST_STEP][PASSED] - (passedCount++): null
+
+15-12-2026T21:06:20 - [TEST_STEP][PASSED] - logInfo("--- Finished Test Case: " + tcId + " | Status: " + status + " ---"): --- Finished Test Case: Test Cases/TC02_Login_Invalid | Status: PASSED ---
+
+15-12-2026T21:06:20 - [MESSAGE][INFO] - --- Finished Test Case: Test Cases/TC02_Login_Invalid | Status: PASSED ---]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/TC03_Book_Appointment_Button_Validation" time="28.861" classname="Test Cases/TC03_Book_Appointment_Button_Validation" status="PASSED" tag="regression,buttons,appointment">
+         <system-out><![CDATA[15-12-2026T21:06:20 - [TEST_CASE][PASSED] - Test Cases/TC03_Book_Appointment_Button_Validation: Test Cases/TC03_Book_Appointment_Button_Validation
+
+15-12-2026T21:06:20 - [TEST_STEP][PASSED] - Start listener action : beforeTestCase: --- Starting Test Case: Test Cases/TC03_Book_Appointment_Button_Validation ---
+
+15-12-2026T21:06:20 - [TEST_STEP][PASSED] - logInfo("--- Starting Test Case: " + testCaseContext.getTestCaseId() + " ---"): --- Starting Test Case: Test Cases/TC03_Book_Appointment_Button_Validation ---
+
+15-12-2026T21:06:20 - [MESSAGE][INFO] - --- Starting Test Case: Test Cases/TC03_Book_Appointment_Button_Validation ---
+
+15-12-2026T21:06:20 - [TEST_STEP][PASSED] - cura.ButtonValidator.openCuraApp(baseUrl): cura.ButtonValidator.openCuraApp is PASSED
+
+15-12-2026T21:06:20 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+15-12-2026T21:06:20 - [MESSAGE][INFO] - User set preference: ['args', '[--incognito, --disable-save-password-bubble, --disable-features=PasswordLeakDetection]']
+
+15-12-2026T21:06:20 - [MESSAGE][INFO] - User set preference: ['prefs', '{credentials_enable_service=false, profile.password_manager_enabled=false, profile.password_manager_leak_detection=false}']
+
+15-12-2026T21:06:20 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+15-12-2026T21:06:21 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+15-12-2026T21:06:22 - [MESSAGE][PASSED] - Current window maximized
+
+15-12-2026T21:06:30 - [MESSAGE][PASSED] - Navigate to 'https://katalon-demo-cura.herokuapp.com/' successfully
+
+15-12-2026T21:06:30 - [MESSAGE][PASSED] - cura.ButtonValidator.openCuraApp is PASSED
+
+15-12-2026T21:06:30 - [TEST_STEP][PASSED] - cura.ButtonValidator.verifyAndClickButton(findTestObject("Object Repository/CURA/btn_MakeAppointment"), "Make Appointment", timeout): cura.ButtonValidator.verifyAndClickButton is PASSED
+
+15-12-2026T21:06:30 - [MESSAGE][PASSED] - Object 'Object Repository/CURA/btn_MakeAppointment' is visible
+
+15-12-2026T21:06:31 - [MESSAGE][PASSED] - Scroll to object 'Object Repository/CURA/btn_MakeAppointment' successfully
+
+15-12-2026T21:06:31 - [MESSAGE][PASSED] - Object 'Object Repository/CURA/btn_MakeAppointment' is visible
+
+15-12-2026T21:06:31 - [MESSAGE][PASSED] - Object 'Object Repository/CURA/btn_MakeAppointment' is clickable
+
+15-12-2026T21:06:31 - [MESSAGE][INFO] - Verified clickable button: Make Appointment
+
+15-12-2026T21:06:32 - [MESSAGE][PASSED] - Object: 'Object Repository/CURA/btn_MakeAppointment' is clicked on
+
+15-12-2026T21:06:32 - [MESSAGE][PASSED] - cura.ButtonValidator.verifyAndClickButton is PASSED
+
+15-12-2026T21:06:32 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/CURA/txt_Username"), username): Text 'John Doe' is set on object 'Object Repository/CURA/txt_Username'
+
+15-12-2026T21:06:33 - [MESSAGE][PASSED] - Text 'John Doe' is set on object 'Object Repository/CURA/txt_Username'
+
+15-12-2026T21:06:33 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/CURA/txt_Password"), password): Text 'ThisIsNotAPassword' is set on object 'Object Repository/CURA/txt_Password'
+
+15-12-2026T21:06:34 - [MESSAGE][PASSED] - Text 'ThisIsNotAPassword' is set on object 'Object Repository/CURA/txt_Password'
+
+15-12-2026T21:06:34 - [TEST_STEP][PASSED] - cura.ButtonValidator.verifyAndClickButton(findTestObject("Object Repository/CURA/btn_Login"), "Login", timeout): cura.ButtonValidator.verifyAndClickButton is PASSED
+
+15-12-2026T21:06:34 - [MESSAGE][PASSED] - Object 'Object Repository/CURA/btn_Login' is visible
+
+15-12-2026T21:06:34 - [MESSAGE][PASSED] - Scroll to object 'Object Repository/CURA/btn_Login' successfully
+
+15-12-2026T21:06:34 - [MESSAGE][PASSED] - Object 'Object Repository/CURA/btn_Login' is visible
+
+15-12-2026T21:06:35 - [MESSAGE][PASSED] - Object 'Object Repository/CURA/btn_Login' is clickable
+
+15-12-2026T21:06:35 - [MESSAGE][INFO] - Verified clickable button: Login
+
+15-12-2026T21:06:36 - [MESSAGE][PASSED] - Object: 'Object Repository/CURA/btn_Login' is clicked on
+
+15-12-2026T21:06:36 - [MESSAGE][PASSED] - cura.ButtonValidator.verifyAndClickButton is PASSED
+
+15-12-2026T21:06:36 - [TEST_STEP][PASSED] - selectOptionByLabel(findTestObject("Object Repository/CURA/dd_Facility"), "Hongkong CURA Healthcare Center", false): All options with label 'Hongkong CURA Healthcare Center' are selected in object 'Object Repository/CURA/dd_Facility' 
+
+15-12-2026T21:06:37 - [MESSAGE][PASSED] - All options with label 'Hongkong CURA Healthcare Center' are selected in object 'Object Repository/CURA/dd_Facility' 
+
+15-12-2026T21:06:37 - [TEST_STEP][PASSED] - cura.ButtonValidator.ensureCheckboxChecked(findTestObject("Object Repository/CURA/chk_HospitalReadmission"), timeout): cura.ButtonValidator.ensureCheckboxChecked is PASSED
+
+15-12-2026T21:06:37 - [MESSAGE][PASSED] - Object 'Object Repository/CURA/chk_HospitalReadmission' is visible
+
+15-12-2026T21:06:38 - [MESSAGE][PASSED] - Scroll to object 'Object Repository/CURA/chk_HospitalReadmission' successfully
+
+15-12-2026T21:06:38 - [MESSAGE][PASSED] - Object 'Object Repository/CURA/chk_HospitalReadmission' is clickable
+
+15-12-2026T21:06:38 - [MESSAGE][PASSED] - Object 'Object Repository/CURA/chk_HospitalReadmission' is checked
+
+15-12-2026T21:06:38 - [MESSAGE][PASSED] - Object 'Object Repository/CURA/chk_HospitalReadmission' is checked
+
+15-12-2026T21:06:38 - [MESSAGE][PASSED] - cura.ButtonValidator.ensureCheckboxChecked is PASSED
+
+15-12-2026T21:06:38 - [TEST_STEP][PASSED] - cura.ButtonValidator.selectAndVerifyRadio(findTestObject("Object Repository/CURA/radio_Medicaid"), "Medicaid", timeout): cura.ButtonValidator.selectAndVerifyRadio is PASSED
+
+15-12-2026T21:06:39 - [MESSAGE][PASSED] - Object 'Object Repository/CURA/radio_Medicaid' is visible
+
+15-12-2026T21:06:39 - [MESSAGE][PASSED] - Scroll to object 'Object Repository/CURA/radio_Medicaid' successfully
+
+15-12-2026T21:06:39 - [MESSAGE][PASSED] - Object 'Object Repository/CURA/radio_Medicaid' is clickable
+
+15-12-2026T21:06:40 - [MESSAGE][PASSED] - Object: 'Object Repository/CURA/radio_Medicaid' is clicked on
+
+15-12-2026T21:06:40 - [MESSAGE][PASSED] - Object 'Object Repository/CURA/radio_Medicaid' is checked
+
+15-12-2026T21:06:40 - [MESSAGE][INFO] - Selected healthcare program radio: Medicaid
+
+15-12-2026T21:06:40 - [MESSAGE][PASSED] - cura.ButtonValidator.selectAndVerifyRadio is PASSED
+
+15-12-2026T21:06:40 - [TEST_STEP][PASSED] - cura.ButtonValidator.selectAndVerifyRadio(findTestObject("Object Repository/CURA/radio_None"), "None", timeout): cura.ButtonValidator.selectAndVerifyRadio is PASSED
+
+15-12-2026T21:06:40 - [MESSAGE][PASSED] - Object 'Object Repository/CURA/radio_None' is visible
+
+15-12-2026T21:06:40 - [MESSAGE][PASSED] - Scroll to object 'Object Repository/CURA/radio_None' successfully
+
+15-12-2026T21:06:41 - [MESSAGE][PASSED] - Object 'Object Repository/CURA/radio_None' is clickable
+
+15-12-2026T21:06:41 - [MESSAGE][PASSED] - Object: 'Object Repository/CURA/radio_None' is clicked on
+
+15-12-2026T21:06:41 - [MESSAGE][PASSED] - Object 'Object Repository/CURA/radio_None' is checked
+
+15-12-2026T21:06:41 - [MESSAGE][INFO] - Selected healthcare program radio: None
+
+15-12-2026T21:06:41 - [MESSAGE][PASSED] - cura.ButtonValidator.selectAndVerifyRadio is PASSED
+
+15-12-2026T21:06:41 - [TEST_STEP][PASSED] - cura.ButtonValidator.selectAndVerifyRadio(findTestObject("Object Repository/CURA/radio_Medicare"), "Medicare", timeout): cura.ButtonValidator.selectAndVerifyRadio is PASSED
+
+15-12-2026T21:06:41 - [MESSAGE][PASSED] - Object 'Object Repository/CURA/radio_Medicare' is visible
+
+15-12-2026T21:06:42 - [MESSAGE][PASSED] - Scroll to object 'Object Repository/CURA/radio_Medicare' successfully
+
+15-12-2026T21:06:42 - [MESSAGE][PASSED] - Object 'Object Repository/CURA/radio_Medicare' is clickable
+
+15-12-2026T21:06:42 - [MESSAGE][PASSED] - Object: 'Object Repository/CURA/radio_Medicare' is clicked on
+
+15-12-2026T21:06:43 - [MESSAGE][PASSED] - Object 'Object Repository/CURA/radio_Medicare' is checked
+
+15-12-2026T21:06:43 - [MESSAGE][INFO] - Selected healthcare program radio: Medicare
+
+15-12-2026T21:06:43 - [MESSAGE][PASSED] - cura.ButtonValidator.selectAndVerifyRadio is PASSED
+
+15-12-2026T21:06:43 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/CURA/txt_VisitDate"), "20/12/2026"): Text '20/12/2026' is set on object 'Object Repository/CURA/txt_VisitDate'
+
+15-12-2026T21:06:43 - [MESSAGE][PASSED] - Text '20/12/2026' is set on object 'Object Repository/CURA/txt_VisitDate'
+
+15-12-2026T21:06:43 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/CURA/txt_Comment"), "Automated regression booking with button validation"): Text 'Automated regression booking with button validation' is set on object 'Object Repository/CURA/txt_Comment'
+
+15-12-2026T21:06:44 - [MESSAGE][PASSED] - Text 'Automated regression booking with button validation' is set on object 'Object Repository/CURA/txt_Comment'
+
+15-12-2026T21:06:44 - [TEST_STEP][PASSED] - cura.ButtonValidator.verifyAndClickButton(findTestObject("Object Repository/CURA/btn_BookAppointment"), "Book Appointment", timeout): cura.ButtonValidator.verifyAndClickButton is PASSED
+
+15-12-2026T21:06:45 - [MESSAGE][PASSED] - Object 'Object Repository/CURA/btn_BookAppointment' is visible
+
+15-12-2026T21:06:45 - [MESSAGE][PASSED] - Scroll to object 'Object Repository/CURA/btn_BookAppointment' successfully
+
+15-12-2026T21:06:45 - [MESSAGE][PASSED] - Object 'Object Repository/CURA/btn_BookAppointment' is visible
+
+15-12-2026T21:06:45 - [MESSAGE][PASSED] - Object 'Object Repository/CURA/btn_BookAppointment' is clickable
+
+15-12-2026T21:06:45 - [MESSAGE][INFO] - Verified clickable button: Book Appointment
+
+15-12-2026T21:06:46 - [MESSAGE][PASSED] - Object: 'Object Repository/CURA/btn_BookAppointment' is clicked on
+
+15-12-2026T21:06:46 - [MESSAGE][PASSED] - cura.ButtonValidator.verifyAndClickButton is PASSED
+
+15-12-2026T21:06:46 - [TEST_STEP][PASSED] - waitForElementVisible(findTestObject("Object Repository/CURA/lbl_AppointmentConfirmation"), timeout): Object 'Object Repository/CURA/lbl_AppointmentConfirmation' is visible
+
+15-12-2026T21:06:47 - [MESSAGE][PASSED] - Object 'Object Repository/CURA/lbl_AppointmentConfirmation' is visible
+
+15-12-2026T21:06:47 - [TEST_STEP][PASSED] - verifyElementText(findTestObject("Object Repository/CURA/lbl_AppointmentConfirmation"), "Appointment Confirmation"): Actual text and expected text of test object 'Object Repository/CURA/lbl_AppointmentConfirmation' are matched.
+
+15-12-2026T21:06:47 - [MESSAGE][PASSED] - Actual text and expected text of test object 'Object Repository/CURA/lbl_AppointmentConfirmation' are matched.
+
+15-12-2026T21:06:47 - [TEST_STEP][PASSED] - cura.ButtonValidator.verifyAndClickButton(findTestObject("Object Repository/CURA/btn_GoToHomepage"), "Go to Homepage", timeout): cura.ButtonValidator.verifyAndClickButton is PASSED
+
+15-12-2026T21:06:47 - [MESSAGE][PASSED] - Object 'Object Repository/CURA/btn_GoToHomepage' is visible
+
+15-12-2026T21:06:47 - [MESSAGE][PASSED] - Scroll to object 'Object Repository/CURA/btn_GoToHomepage' successfully
+
+15-12-2026T21:06:48 - [MESSAGE][PASSED] - Object 'Object Repository/CURA/btn_GoToHomepage' is visible
+
+15-12-2026T21:06:48 - [MESSAGE][PASSED] - Object 'Object Repository/CURA/btn_GoToHomepage' is clickable
+
+15-12-2026T21:06:48 - [MESSAGE][INFO] - Verified clickable button: Go to Homepage
+
+15-12-2026T21:06:49 - [MESSAGE][PASSED] - Object: 'Object Repository/CURA/btn_GoToHomepage' is clicked on
+
+15-12-2026T21:06:49 - [MESSAGE][PASSED] - cura.ButtonValidator.verifyAndClickButton is PASSED
+
+15-12-2026T21:06:49 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+15-12-2026T21:06:49 - [MESSAGE][PASSED] - Browser is closed
+
+15-12-2026T21:06:49 - [TEST_STEP][PASSED] - Start listener action : afterTestCase: --- Finished Test Case: Test Cases/TC03_Book_Appointment_Button_Validation | Status: PASSED ---
+
+15-12-2026T21:06:49 - [TEST_STEP][PASSED] - status = testCaseContext.getTestCaseStatus(): null
+
+15-12-2026T21:06:49 - [TEST_STEP][PASSED] - tcId = testCaseContext.getTestCaseId(): null
+
+15-12-2026T21:06:49 - [TEST_STEP][PASSED] - if ("PASSED".equalsIgnoreCase(status)): null
+
+15-12-2026T21:06:49 - [TEST_STEP][PASSED] - (passedCount++): null
+
+15-12-2026T21:06:49 - [TEST_STEP][PASSED] - logInfo("--- Finished Test Case: " + tcId + " | Status: " + status + " ---"): --- Finished Test Case: Test Cases/TC03_Book_Appointment_Button_Validation | Status: PASSED ---
+
+15-12-2026T21:06:49 - [MESSAGE][INFO] - --- Finished Test Case: Test Cases/TC03_Book_Appointment_Button_Validation | Status: PASSED ---]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/TC04_Verify_History_And_Logout" time="15.658" classname="Test Cases/TC04_Verify_History_And_Logout" status="PASSED" tag="regression,history,logout">
+         <system-out><![CDATA[15-12-2026T21:06:49 - [TEST_CASE][PASSED] - Test Cases/TC04_Verify_History_And_Logout: Test Cases/TC04_Verify_History_And_Logout
+
+15-12-2026T21:06:49 - [TEST_STEP][PASSED] - Start listener action : beforeTestCase: --- Starting Test Case: Test Cases/TC04_Verify_History_And_Logout ---
+
+15-12-2026T21:06:49 - [TEST_STEP][PASSED] - logInfo("--- Starting Test Case: " + testCaseContext.getTestCaseId() + " ---"): --- Starting Test Case: Test Cases/TC04_Verify_History_And_Logout ---
+
+15-12-2026T21:06:49 - [MESSAGE][INFO] - --- Starting Test Case: Test Cases/TC04_Verify_History_And_Logout ---
+
+15-12-2026T21:06:49 - [TEST_STEP][PASSED] - cura.ButtonValidator.openCuraApp(baseUrl): cura.ButtonValidator.openCuraApp is PASSED
+
+15-12-2026T21:06:49 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+15-12-2026T21:06:49 - [MESSAGE][INFO] - User set preference: ['args', '[--incognito, --disable-save-password-bubble, --disable-features=PasswordLeakDetection]']
+
+15-12-2026T21:06:49 - [MESSAGE][INFO] - User set preference: ['prefs', '{credentials_enable_service=false, profile.password_manager_enabled=false, profile.password_manager_leak_detection=false}']
+
+15-12-2026T21:06:49 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+15-12-2026T21:06:50 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+15-12-2026T21:06:50 - [MESSAGE][PASSED] - Current window maximized
+
+15-12-2026T21:06:53 - [MESSAGE][PASSED] - Navigate to 'https://katalon-demo-cura.herokuapp.com/' successfully
+
+15-12-2026T21:06:53 - [MESSAGE][PASSED] - cura.ButtonValidator.openCuraApp is PASSED
+
+15-12-2026T21:06:53 - [TEST_STEP][PASSED] - cura.ButtonValidator.verifyAndClickButton(findTestObject("Object Repository/CURA/btn_MakeAppointment"), "Make Appointment", timeout): cura.ButtonValidator.verifyAndClickButton is PASSED
+
+15-12-2026T21:06:54 - [MESSAGE][PASSED] - Object 'Object Repository/CURA/btn_MakeAppointment' is visible
+
+15-12-2026T21:06:54 - [MESSAGE][PASSED] - Scroll to object 'Object Repository/CURA/btn_MakeAppointment' successfully
+
+15-12-2026T21:06:54 - [MESSAGE][PASSED] - Object 'Object Repository/CURA/btn_MakeAppointment' is visible
+
+15-12-2026T21:06:54 - [MESSAGE][PASSED] - Object 'Object Repository/CURA/btn_MakeAppointment' is clickable
+
+15-12-2026T21:06:54 - [MESSAGE][INFO] - Verified clickable button: Make Appointment
+
+15-12-2026T21:06:55 - [MESSAGE][PASSED] - Object: 'Object Repository/CURA/btn_MakeAppointment' is clicked on
+
+15-12-2026T21:06:55 - [MESSAGE][PASSED] - cura.ButtonValidator.verifyAndClickButton is PASSED
+
+15-12-2026T21:06:55 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/CURA/txt_Username"), username): Text 'John Doe' is set on object 'Object Repository/CURA/txt_Username'
+
+15-12-2026T21:06:56 - [MESSAGE][PASSED] - Text 'John Doe' is set on object 'Object Repository/CURA/txt_Username'
+
+15-12-2026T21:06:56 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/CURA/txt_Password"), password): Text 'ThisIsNotAPassword' is set on object 'Object Repository/CURA/txt_Password'
+
+15-12-2026T21:06:57 - [MESSAGE][PASSED] - Text 'ThisIsNotAPassword' is set on object 'Object Repository/CURA/txt_Password'
+
+15-12-2026T21:06:57 - [TEST_STEP][PASSED] - cura.ButtonValidator.verifyAndClickButton(findTestObject("Object Repository/CURA/btn_Login"), "Login", timeout): cura.ButtonValidator.verifyAndClickButton is PASSED
+
+15-12-2026T21:06:57 - [MESSAGE][PASSED] - Object 'Object Repository/CURA/btn_Login' is visible
+
+15-12-2026T21:06:58 - [MESSAGE][PASSED] - Scroll to object 'Object Repository/CURA/btn_Login' successfully
+
+15-12-2026T21:06:58 - [MESSAGE][PASSED] - Object 'Object Repository/CURA/btn_Login' is visible
+
+15-12-2026T21:06:58 - [MESSAGE][PASSED] - Object 'Object Repository/CURA/btn_Login' is clickable
+
+15-12-2026T21:06:58 - [MESSAGE][INFO] - Verified clickable button: Login
+
+15-12-2026T21:06:59 - [MESSAGE][PASSED] - Object: 'Object Repository/CURA/btn_Login' is clicked on
+
+15-12-2026T21:06:59 - [MESSAGE][PASSED] - cura.ButtonValidator.verifyAndClickButton is PASSED
+
+15-12-2026T21:06:59 - [TEST_STEP][PASSED] - cura.ButtonValidator.verifyAndClickButton(findTestObject("Object Repository/CURA/btn_MenuToggle"), "Sidebar Menu Toggle", timeout): cura.ButtonValidator.verifyAndClickButton is PASSED
+
+15-12-2026T21:07:00 - [MESSAGE][PASSED] - Object 'Object Repository/CURA/btn_MenuToggle' is visible
+
+15-12-2026T21:07:00 - [MESSAGE][PASSED] - Scroll to object 'Object Repository/CURA/btn_MenuToggle' successfully
+
+15-12-2026T21:07:00 - [MESSAGE][PASSED] - Object 'Object Repository/CURA/btn_MenuToggle' is visible
+
+15-12-2026T21:07:00 - [MESSAGE][PASSED] - Object 'Object Repository/CURA/btn_MenuToggle' is clickable
+
+15-12-2026T21:07:00 - [MESSAGE][INFO] - Verified clickable button: Sidebar Menu Toggle
+
+15-12-2026T21:07:01 - [MESSAGE][PASSED] - Object: 'Object Repository/CURA/btn_MenuToggle' is clicked on
+
+15-12-2026T21:07:01 - [MESSAGE][PASSED] - cura.ButtonValidator.verifyAndClickButton is PASSED
+
+15-12-2026T21:07:01 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/CURA/lnk_History")): Object: 'Object Repository/CURA/lnk_History' is clicked on
+
+15-12-2026T21:07:01 - [MESSAGE][PASSED] - Object: 'Object Repository/CURA/lnk_History' is clicked on
+
+15-12-2026T21:07:01 - [TEST_STEP][PASSED] - waitForElementVisible(findTestObject("Object Repository/CURA/lbl_HistoryHeading"), timeout): Object 'Object Repository/CURA/lbl_HistoryHeading' is visible
+
+15-12-2026T21:07:02 - [MESSAGE][PASSED] - Object 'Object Repository/CURA/lbl_HistoryHeading' is visible
+
+15-12-2026T21:07:02 - [TEST_STEP][PASSED] - verifyElementText(findTestObject("Object Repository/CURA/lbl_HistoryHeading"), "History"): Actual text and expected text of test object 'Object Repository/CURA/lbl_HistoryHeading' are matched.
+
+15-12-2026T21:07:02 - [MESSAGE][PASSED] - Actual text and expected text of test object 'Object Repository/CURA/lbl_HistoryHeading' are matched.
+
+15-12-2026T21:07:02 - [TEST_STEP][PASSED] - cura.ButtonValidator.verifyAndClickButton(findTestObject("Object Repository/CURA/btn_MenuToggle"), "Sidebar Menu Toggle", timeout): cura.ButtonValidator.verifyAndClickButton is PASSED
+
+15-12-2026T21:07:02 - [MESSAGE][PASSED] - Object 'Object Repository/CURA/btn_MenuToggle' is visible
+
+15-12-2026T21:07:02 - [MESSAGE][PASSED] - Scroll to object 'Object Repository/CURA/btn_MenuToggle' successfully
+
+15-12-2026T21:07:03 - [MESSAGE][PASSED] - Object 'Object Repository/CURA/btn_MenuToggle' is visible
+
+15-12-2026T21:07:03 - [MESSAGE][PASSED] - Object 'Object Repository/CURA/btn_MenuToggle' is clickable
+
+15-12-2026T21:07:03 - [MESSAGE][INFO] - Verified clickable button: Sidebar Menu Toggle
+
+15-12-2026T21:07:03 - [MESSAGE][PASSED] - Object: 'Object Repository/CURA/btn_MenuToggle' is clicked on
+
+15-12-2026T21:07:03 - [MESSAGE][PASSED] - cura.ButtonValidator.verifyAndClickButton is PASSED
+
+15-12-2026T21:07:03 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/CURA/lnk_Logout")): Object: 'Object Repository/CURA/lnk_Logout' is clicked on
+
+15-12-2026T21:07:04 - [MESSAGE][PASSED] - Object: 'Object Repository/CURA/lnk_Logout' is clicked on
+
+15-12-2026T21:07:04 - [TEST_STEP][PASSED] - waitForElementVisible(findTestObject("Object Repository/CURA/btn_MakeAppointment"), timeout): Object 'Object Repository/CURA/btn_MakeAppointment' is visible
+
+15-12-2026T21:07:05 - [MESSAGE][PASSED] - Object 'Object Repository/CURA/btn_MakeAppointment' is visible
+
+15-12-2026T21:07:05 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+15-12-2026T21:07:05 - [MESSAGE][PASSED] - Browser is closed
+
+15-12-2026T21:07:05 - [TEST_STEP][PASSED] - Start listener action : afterTestCase: --- Finished Test Case: Test Cases/TC04_Verify_History_And_Logout | Status: PASSED ---
+
+15-12-2026T21:07:05 - [TEST_STEP][PASSED] - status = testCaseContext.getTestCaseStatus(): null
+
+15-12-2026T21:07:05 - [TEST_STEP][PASSED] - tcId = testCaseContext.getTestCaseId(): null
+
+15-12-2026T21:07:05 - [TEST_STEP][PASSED] - if ("PASSED".equalsIgnoreCase(status)): null
+
+15-12-2026T21:07:05 - [TEST_STEP][PASSED] - (passedCount++): null
+
+15-12-2026T21:07:05 - [TEST_STEP][PASSED] - logInfo("--- Finished Test Case: " + tcId + " | Status: " + status + " ---"): --- Finished Test Case: Test Cases/TC04_Verify_History_And_Logout | Status: PASSED ---
+
+15-12-2026T21:07:05 - [MESSAGE][INFO] - --- Finished Test Case: Test Cases/TC04_Verify_History_And_Logout | Status: PASSED ---]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <system-out><![CDATA[15-12-2026T21:05:56 - [TEST_STEP][PASSED] - Start listener action : beforeTestSuite: === Starting Test Suite: Test Suites/TS_CURA_Regression ===
+
+15-12-2026T21:05:56 - [TEST_STEP][PASSED] - passedCount = 0: null
+
+15-12-2026T21:05:56 - [TEST_STEP][PASSED] - failedCount = 0: null
+
+15-12-2026T21:05:56 - [TEST_STEP][PASSED] - suiteStartMillis = System.currentTimeMillis(): null
+
+15-12-2026T21:05:56 - [TEST_STEP][PASSED] - logInfo("=== Starting Test Suite: " + testSuiteContext.getTestSuiteId() + " ==="): === Starting Test Suite: Test Suites/TS_CURA_Regression ===
+
+15-12-2026T21:05:56 - [MESSAGE][INFO] - === Starting Test Suite: Test Suites/TS_CURA_Regression ===
+
+15-12-2026T21:05:56 - [TEST_SUITE][PASSED] - TS_CURA_Regression: null
+
+15-12-2026T21:07:05 - [TEST_STEP][ERROR] - Start listener action : afterTestSuite: groovy.lang.GroovyRuntimeException: Ambiguous method overloading for method java.lang.Math#max.
+Cannot resolve which method to invoke for [class java.lang.Long, class java.math.BigDecimal] due to overlapping prototypes between:
+	[double, double]
+	[float, float]
+	at CURATestListener.afterTestSuite(CURATestListener.groovy:55)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at com.kms.katalon.core.context.internal.TestHooker.invokeMethod(TestHooker.java:111)
+	at com.kms.katalon.core.context.internal.TestHooker.lambda$3(TestHooker.java:95)
+	at com.kms.katalon.core.context.internal.TestHooker.invokeContextMethods(TestHooker.java:94)
+	at com.kms.katalon.core.context.internal.TestListenerCollector.lambda$3(TestListenerCollector.java:105)
+	at com.kms.katalon.core.context.internal.TestListenerCollector.handleListenerEvent(TestListenerCollector.java:102)
+	at com.kms.katalon.core.context.internal.ExecutionEventManager.publicEvent(ExecutionEventManager.java:47)
+	at com.kms.katalon.core.main.TestSuiteExecutor.executeListenerAfterTestSuite(TestSuiteExecutor.java:154)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:119)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:241)
+	at S1215_4.run(S1215_4.groovy:41)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+
+
+15-12-2026T21:07:05 - [TEST_STEP][ERROR] - elapsedSec = Math.max(1, System.currentTimeMillis() - suiteStartMillis / 1000): groovy.lang.GroovyRuntimeException: Ambiguous method overloading for method java.lang.Math#max.
+Cannot resolve which method to invoke for [class java.lang.Long, class java.math.BigDecimal] due to overlapping prototypes between:
+	[double, double]
+	[float, float]
+	at CURATestListener.afterTestSuite(CURATestListener.groovy:55)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at com.kms.katalon.core.context.internal.TestHooker.invokeMethod(TestHooker.java:111)
+	at com.kms.katalon.core.context.internal.TestHooker.lambda$3(TestHooker.java:95)
+	at com.kms.katalon.core.context.internal.TestHooker.invokeContextMethods(TestHooker.java:94)
+	at com.kms.katalon.core.context.internal.TestListenerCollector.lambda$3(TestListenerCollector.java:105)
+	at com.kms.katalon.core.context.internal.TestListenerCollector.handleListenerEvent(TestListenerCollector.java:102)
+	at com.kms.katalon.core.context.internal.ExecutionEventManager.publicEvent(ExecutionEventManager.java:47)
+	at com.kms.katalon.core.main.TestSuiteExecutor.executeListenerAfterTestSuite(TestSuiteExecutor.java:154)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:119)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:241)
+	at S1215_4.run(S1215_4.groovy:41)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+
+
+15-12-2026T21:07:05 - [MESSAGE][ERROR] - groovy.lang.GroovyRuntimeException: Ambiguous method overloading for method java.lang.Math#max.
+Cannot resolve which method to invoke for [class java.lang.Long, class java.math.BigDecimal] due to overlapping prototypes between:
+	[double, double]
+	[float, float]
+	at CURATestListener.afterTestSuite(CURATestListener.groovy:55)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at com.kms.katalon.core.context.internal.TestHooker.invokeMethod(TestHooker.java:111)
+	at com.kms.katalon.core.context.internal.TestHooker.lambda$3(TestHooker.java:95)
+	at com.kms.katalon.core.context.internal.TestHooker.invokeContextMethods(TestHooker.java:94)
+	at com.kms.katalon.core.context.internal.TestListenerCollector.lambda$3(TestListenerCollector.java:105)
+	at com.kms.katalon.core.context.internal.TestListenerCollector.handleListenerEvent(TestListenerCollector.java:102)
+	at com.kms.katalon.core.context.internal.ExecutionEventManager.publicEvent(ExecutionEventManager.java:47)
+	at com.kms.katalon.core.main.TestSuiteExecutor.executeListenerAfterTestSuite(TestSuiteExecutor.java:154)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:119)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:241)
+	at S1215_4.run(S1215_4.groovy:41)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)]]></system-out>
+      <system-err><![CDATA[]]></system-err>
+   </testsuite>
+</testsuites>

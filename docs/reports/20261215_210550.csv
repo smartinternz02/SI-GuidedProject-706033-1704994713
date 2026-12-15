@@ -1,0 +1,68 @@
+Suite/Test/Step Name,Browser,Description,Tag,Start time,End time,Duration,Status
+TS_CURA_Regression,Chrome 158.0.8127.109,Full regression suite for CURA Healthcare Service,,15-12-2026 21:05:56,15-12-2026 21:07:05,1m - 8.772s,PASSED
+,,,,,,,
+Start listener action : beforeTestSuite,Chrome 158.0.8127.109,,,15-12-2026 21:05:56,15-12-2026 21:05:56,0.068s,PASSED
+,,,,,,,
+Test Cases/TC01_Login_Valid,Chrome 158.0.8127.109,Verify user can navigate to CURA Login page and sign in with valid demo credentials.,"smoke,login",15-12-2026 21:05:57,15-12-2026 21:06:10,13.118s,PASSED
+Start listener action : beforeTestCase,Chrome 158.0.8127.109,,,15-12-2026 21:05:57,15-12-2026 21:05:57,0.023s,PASSED
+cura.ButtonValidator.openCuraApp(baseUrl),Chrome 158.0.8127.109,,,15-12-2026 21:05:57,15-12-2026 21:06:02,5.434s,PASSED
+"cura.ButtonValidator.verifyAndClickButton(findTestObject(""Object Repository/CURA/btn_MakeAppointment""), ""Make Appointment"", timeout)",Chrome 158.0.8127.109,,,15-12-2026 21:06:02,15-12-2026 21:06:05,2.363s,PASSED
+"setText(findTestObject(""Object Repository/CURA/txt_Username""), username)",Chrome 158.0.8127.109,,,15-12-2026 21:06:05,15-12-2026 21:06:06,1.048s,PASSED
+"setText(findTestObject(""Object Repository/CURA/txt_Password""), password)",Chrome 158.0.8127.109,,,15-12-2026 21:06:06,15-12-2026 21:06:06,0.799s,PASSED
+"cura.ButtonValidator.verifyAndClickButton(findTestObject(""Object Repository/CURA/btn_Login""), ""Login"", timeout)",Chrome 158.0.8127.109,,,15-12-2026 21:06:06,15-12-2026 21:06:09,2.195s,PASSED
+"waitForElementVisible(findTestObject(""Object Repository/CURA/btn_BookAppointment""), timeout)",Chrome 158.0.8127.109,,,15-12-2026 21:06:09,15-12-2026 21:06:09,0.507s,PASSED
+"verifyElementVisible(findTestObject(""Object Repository/CURA/dd_Facility""))",Chrome 158.0.8127.109,,,15-12-2026 21:06:09,15-12-2026 21:06:09,0.311s,PASSED
+closeBrowser(),Chrome 158.0.8127.109,,,15-12-2026 21:06:09,15-12-2026 21:06:10,0.248s,PASSED
+Start listener action : afterTestCase,Chrome 158.0.8127.109,,,15-12-2026 21:06:10,15-12-2026 21:06:10,0.028s,PASSED
+,,,,,,,
+Test Cases/TC02_Login_Invalid,Chrome 158.0.8127.109,Verify login fails with an error message when invalid credentials are entered.,"negative,login",15-12-2026 21:06:10,15-12-2026 21:06:20,10.626s,PASSED
+Start listener action : beforeTestCase,Chrome 158.0.8127.109,,,15-12-2026 21:06:10,15-12-2026 21:06:10,0.005s,PASSED
+cura.ButtonValidator.openCuraApp(baseUrl),Chrome 158.0.8127.109,,,15-12-2026 21:06:10,15-12-2026 21:06:14,3.953s,PASSED
+"cura.ButtonValidator.verifyAndClickButton(findTestObject(""Object Repository/CURA/btn_MakeAppointment""), ""Make Appointment"", timeout)",Chrome 158.0.8127.109,,,15-12-2026 21:06:14,15-12-2026 21:06:16,1.812s,PASSED
+"setText(findTestObject(""Object Repository/CURA/txt_Username""), ""InvalidUser"")",Chrome 158.0.8127.109,,,15-12-2026 21:06:16,15-12-2026 21:06:17,0.995s,PASSED
+"setText(findTestObject(""Object Repository/CURA/txt_Password""), ""WrongPassword123"")",Chrome 158.0.8127.109,,,15-12-2026 21:06:17,15-12-2026 21:06:17,0.795s,PASSED
+"cura.ButtonValidator.verifyAndClickButton(findTestObject(""Object Repository/CURA/btn_Login""), ""Login (Negative)"", timeout)",Chrome 158.0.8127.109,,,15-12-2026 21:06:17,15-12-2026 21:06:19,1.922s,PASSED
+"waitForElementVisible(findTestObject(""Object Repository/CURA/lbl_LoginFailed""), timeout)",Chrome 158.0.8127.109,,,15-12-2026 21:06:19,15-12-2026 21:06:20,0.487s,PASSED
+"verifyElementText(findTestObject(""Object Repository/CURA/lbl_LoginFailed""), ""Login failed! Please ensure the username and password are valid."")",Chrome 158.0.8127.109,,,15-12-2026 21:06:20,15-12-2026 21:06:20,0.308s,PASSED
+closeBrowser(),Chrome 158.0.8127.109,,,15-12-2026 21:06:20,15-12-2026 21:06:20,0.206s,PASSED
+Start listener action : afterTestCase,Chrome 158.0.8127.109,,,15-12-2026 21:06:20,15-12-2026 21:06:20,0.005s,PASSED
+,,,,,,,
+Test Cases/TC03_Book_Appointment_Button_Validation,Chrome 158.0.8127.109,"Validate buttons, checkboxes, radio controls, and complete appointment booking flow.","regression,buttons,appointment",15-12-2026 21:06:20,15-12-2026 21:06:49,28.861s,PASSED
+Start listener action : beforeTestCase,Chrome 158.0.8127.109,,,15-12-2026 21:06:20,15-12-2026 21:06:20,0.000s,PASSED
+cura.ButtonValidator.openCuraApp(baseUrl),Chrome 158.0.8127.109,,,15-12-2026 21:06:20,15-12-2026 21:06:30,9.592s,PASSED
+"cura.ButtonValidator.verifyAndClickButton(findTestObject(""Object Repository/CURA/btn_MakeAppointment""), ""Make Appointment"", timeout)",Chrome 158.0.8127.109,,,15-12-2026 21:06:30,15-12-2026 21:06:32,2.015s,PASSED
+"setText(findTestObject(""Object Repository/CURA/txt_Username""), username)",Chrome 158.0.8127.109,,,15-12-2026 21:06:32,15-12-2026 21:06:33,1.010s,PASSED
+"setText(findTestObject(""Object Repository/CURA/txt_Password""), password)",Chrome 158.0.8127.109,,,15-12-2026 21:06:33,15-12-2026 21:06:34,0.737s,PASSED
+"cura.ButtonValidator.verifyAndClickButton(findTestObject(""Object Repository/CURA/btn_Login""), ""Login"", timeout)",Chrome 158.0.8127.109,,,15-12-2026 21:06:34,15-12-2026 21:06:36,2.495s,PASSED
+"selectOptionByLabel(findTestObject(""Object Repository/CURA/dd_Facility""), ""Hongkong CURA Healthcare Center"", false)",Chrome 158.0.8127.109,,,15-12-2026 21:06:36,15-12-2026 21:06:37,0.870s,PASSED
+"cura.ButtonValidator.ensureCheckboxChecked(findTestObject(""Object Repository/CURA/chk_HospitalReadmission""), timeout)",Chrome 158.0.8127.109,,,15-12-2026 21:06:37,15-12-2026 21:06:38,1.361s,PASSED
+"cura.ButtonValidator.selectAndVerifyRadio(findTestObject(""Object Repository/CURA/radio_Medicaid""), ""Medicaid"", timeout)",Chrome 158.0.8127.109,,,15-12-2026 21:06:38,15-12-2026 21:06:40,1.342s,PASSED
+"cura.ButtonValidator.selectAndVerifyRadio(findTestObject(""Object Repository/CURA/radio_None""), ""None"", timeout)",Chrome 158.0.8127.109,,,15-12-2026 21:06:40,15-12-2026 21:06:41,1.357s,PASSED
+"cura.ButtonValidator.selectAndVerifyRadio(findTestObject(""Object Repository/CURA/radio_Medicare""), ""Medicare"", timeout)",Chrome 158.0.8127.109,,,15-12-2026 21:06:41,15-12-2026 21:06:43,1.430s,PASSED
+"setText(findTestObject(""Object Repository/CURA/txt_VisitDate""), ""20/12/2026"")",Chrome 158.0.8127.109,,,15-12-2026 21:06:43,15-12-2026 21:06:43,0.722s,PASSED
+"setText(findTestObject(""Object Repository/CURA/txt_Comment""), ""Automated regression booking with button validation"")",Chrome 158.0.8127.109,,,15-12-2026 21:06:43,15-12-2026 21:06:44,0.996s,PASSED
+"cura.ButtonValidator.verifyAndClickButton(findTestObject(""Object Repository/CURA/btn_BookAppointment""), ""Book Appointment"", timeout)",Chrome 158.0.8127.109,,,15-12-2026 21:06:44,15-12-2026 21:06:46,1.859s,PASSED
+"waitForElementVisible(findTestObject(""Object Repository/CURA/lbl_AppointmentConfirmation""), timeout)",Chrome 158.0.8127.109,,,15-12-2026 21:06:46,15-12-2026 21:06:47,0.498s,PASSED
+"verifyElementText(findTestObject(""Object Repository/CURA/lbl_AppointmentConfirmation""), ""Appointment Confirmation"")",Chrome 158.0.8127.109,,,15-12-2026 21:06:47,15-12-2026 21:06:47,0.281s,PASSED
+"cura.ButtonValidator.verifyAndClickButton(findTestObject(""Object Repository/CURA/btn_GoToHomepage""), ""Go to Homepage"", timeout)",Chrome 158.0.8127.109,,,15-12-2026 21:06:47,15-12-2026 21:06:49,1.963s,PASSED
+closeBrowser(),Chrome 158.0.8127.109,,,15-12-2026 21:06:49,15-12-2026 21:06:49,0.217s,PASSED
+Start listener action : afterTestCase,Chrome 158.0.8127.109,,,15-12-2026 21:06:49,15-12-2026 21:06:49,0.002s,PASSED
+,,,,,,,
+Test Cases/TC04_Verify_History_And_Logout,Chrome 158.0.8127.109,"Verify sidebar menu button, appointment history page, and logout workflow.","regression,history,logout",15-12-2026 21:06:49,15-12-2026 21:07:05,15.658s,PASSED
+Start listener action : beforeTestCase,Chrome 158.0.8127.109,,,15-12-2026 21:06:49,15-12-2026 21:06:49,0.001s,PASSED
+cura.ButtonValidator.openCuraApp(baseUrl),Chrome 158.0.8127.109,,,15-12-2026 21:06:49,15-12-2026 21:06:53,3.976s,PASSED
+"cura.ButtonValidator.verifyAndClickButton(findTestObject(""Object Repository/CURA/btn_MakeAppointment""), ""Make Appointment"", timeout)",Chrome 158.0.8127.109,,,15-12-2026 21:06:53,15-12-2026 21:06:55,2.237s,PASSED
+"setText(findTestObject(""Object Repository/CURA/txt_Username""), username)",Chrome 158.0.8127.109,,,15-12-2026 21:06:55,15-12-2026 21:06:56,0.955s,PASSED
+"setText(findTestObject(""Object Repository/CURA/txt_Password""), password)",Chrome 158.0.8127.109,,,15-12-2026 21:06:56,15-12-2026 21:06:57,0.698s,PASSED
+"cura.ButtonValidator.verifyAndClickButton(findTestObject(""Object Repository/CURA/btn_Login""), ""Login"", timeout)",Chrome 158.0.8127.109,,,15-12-2026 21:06:57,15-12-2026 21:06:59,1.930s,PASSED
+"cura.ButtonValidator.verifyAndClickButton(findTestObject(""Object Repository/CURA/btn_MenuToggle""), ""Sidebar Menu Toggle"", timeout)",Chrome 158.0.8127.109,,,15-12-2026 21:06:59,15-12-2026 21:07:01,1.600s,PASSED
+"click(findTestObject(""Object Repository/CURA/lnk_History""))",Chrome 158.0.8127.109,,,15-12-2026 21:07:01,15-12-2026 21:07:01,0.588s,PASSED
+"waitForElementVisible(findTestObject(""Object Repository/CURA/lbl_HistoryHeading""), timeout)",Chrome 158.0.8127.109,,,15-12-2026 21:07:01,15-12-2026 21:07:02,0.480s,PASSED
+"verifyElementText(findTestObject(""Object Repository/CURA/lbl_HistoryHeading""), ""History"")",Chrome 158.0.8127.109,,,15-12-2026 21:07:02,15-12-2026 21:07:02,0.271s,PASSED
+"cura.ButtonValidator.verifyAndClickButton(findTestObject(""Object Repository/CURA/btn_MenuToggle""), ""Sidebar Menu Toggle"", timeout)",Chrome 158.0.8127.109,,,15-12-2026 21:07:02,15-12-2026 21:07:03,1.341s,PASSED
+"click(findTestObject(""Object Repository/CURA/lnk_Logout""))",Chrome 158.0.8127.109,,,15-12-2026 21:07:03,15-12-2026 21:07:04,0.802s,PASSED
+"waitForElementVisible(findTestObject(""Object Repository/CURA/btn_MakeAppointment""), timeout)",Chrome 158.0.8127.109,,,15-12-2026 21:07:04,15-12-2026 21:07:05,0.451s,PASSED
+closeBrowser(),Chrome 158.0.8127.109,,,15-12-2026 21:07:05,15-12-2026 21:07:05,0.200s,PASSED
+Start listener action : afterTestCase,Chrome 158.0.8127.109,,,15-12-2026 21:07:05,15-12-2026 21:07:05,0.002s,PASSED
+,,,,,,,
+Start listener action : afterTestSuite,Chrome 158.0.8127.109,,,15-12-2026 21:07:05,15-12-2026 21:07:05,0.022s,ERROR

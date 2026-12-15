@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Validate buttons, checkboxes, radio controls, and complete appointment booking flow.</description>
+   <name>TC03_Book_Appointment_Button_Validation</name>
+   <tag>regression,buttons,appointment</tag>
+   <comment></comment>
+   <testCaseGuid>70603302-0001-0001-0001-000000000003</testCaseGuid>
+</TestCaseEntity>

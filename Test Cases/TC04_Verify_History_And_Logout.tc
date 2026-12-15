@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Verify sidebar menu button, appointment history page, and logout workflow.</description>
+   <name>TC04_Verify_History_And_Logout</name>
+   <tag>regression,history,logout</tag>
+   <comment></comment>
+   <testCaseGuid>70603302-0001-0001-0001-000000000004</testCaseGuid>
+</TestCaseEntity>
